@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Banco Exemplo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🏦 Banco Exemplo</h1>
+
+    <div id="loginBox">
+      <h2>Login</h2>
+
+      <input type="text" id="nome" placeholder="Nome de usuário">
+      <input type="password" id="senha" placeholder="Senha">
+
+      <button onclick="login()">Entrar</button>
+
+      <p id="erro"></p>
+    </div>
+
+    <div id="painel" class="hidden">
+      <h2>Bem-vindo!</h2>
+      <p id="msg"></p>
+
+      <button onclick="logout()">Sair</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
